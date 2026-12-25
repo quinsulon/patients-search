@@ -1,5 +1,5 @@
 fetchPatientsList() {
-  const encodedURI = encodeURI(`/api/patients`)
+  const encodedURI = encodeURI(`/api/patients`);
 
   return fetch(encodedURI)
     .then((data) => data.json())

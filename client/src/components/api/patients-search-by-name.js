@@ -10,7 +10,7 @@ fetchPatient(input) {
     .then((body) => body.json())
     .then((data) => {
       list = data;
-      console.log('Patients search-search-by-name data: ', list);
+      console.log('Patients Search: search-by-name data: ', list);
     })
     .catch((error) => {
       console.warn(error)
